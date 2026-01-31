@@ -8,20 +8,28 @@ const numbers = [10, 5, 8, 12, 3, 7, 15, 2, 9, 6];
 function sum(arr) {
   // TODO: Return the sum of all numbers
   // Hint: Use a for loop or arr.reduce()
+  let total = 0;
+  for (let i = 0; i < arr.length; i++) {
+    total += arr[i];
+  }
+  return total;
 }
 
 function average(arr) {
   // TODO: Return the average
   // Hint: Use your sum function!
+  return sum(arr) / arr.length;
 }
 
 function min(arr) {
   // TODO: Return the smallest number
   // Hint: Use Math.min(...arr)
+  return Math.min(...arr);
 }
 
 function max(arr) {
   // TODO: Return the largest number
+  return Math.max(...arr);
 }
 
 // ============ PART 2: STRING FUNCTIONS ============
@@ -46,14 +54,14 @@ const student = {
   name: "Your Name",
   age: 20,
   grades: [85, 92, 78, 90, 88],
-  
-  getAverage: function() {
+
+  getAverage: function () {
     // TODO: Return average of this.grades
   },
-  
-  isHonorRoll: function() {
+
+  isHonorRoll: function () {
     // TODO: Return true if average > 85
-  }
+  },
 };
 
 // ============ TEST YOUR CODE ============
