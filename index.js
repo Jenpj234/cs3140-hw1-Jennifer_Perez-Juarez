@@ -36,17 +36,27 @@ function max(arr) {
 function capitalize(str) {
   // TODO: Return string with first letter capitalized
   // "hello" -> "Hello"
+  return str.charAt(0).toUpperCase() + str.slice(1);
 }
 
 function reverse(str) {
   // TODO: Return the string reversed
   // "hello" -> "olleh"
   // Hint: str.split("").reverse().join("")
+  return str.split("").reverse().join("");
 }
 
 function countVowels(str) {
   // TODO: Return count of vowels (a, e, i, o, u)
   // "hello" -> 2
+  const vowels = "aeiouAEIOU";
+  let count = 0;
+  for (let char of str) {
+    if (vowels.includes(char)) {
+      count++;
+    }
+  }
+  return count;
 }
 
 // ============ PART 3: OBJECT ============
