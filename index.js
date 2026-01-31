@@ -98,3 +98,5 @@ console.log("Student:", student.name);
 console.log("Grades:", student.grades);
 console.log("Average:", student.getAverage());
 console.log("Honor Roll:", student.isHonorRoll());
+
+// End of Homework 1
